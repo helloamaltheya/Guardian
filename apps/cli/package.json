@@ -1,14 +1,40 @@
 {
-  "name": "@guardian/cli",
-  "version": "0.0.1",
-  "private": true,
+  "name": "@amaltheya/guardian",
+  "version": "0.1.0",
+  "description": "Local, deterministic dependency-upgrade impact analysis for Node.js/TypeScript projects — free CLI, no AI, nothing leaves your machine.",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gotacme-31/Guardian.git",
+    "directory": "apps/cli"
+  },
+  "bin": {
+    "guardian": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "type": "module",
   "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --format=esm --target=node20 --outfile=dist/cli.js --external:semver --external:ssri --external:tar --external:ts-morph --external:yaml",
     "dev": "tsx src/index.ts",
     "test": "vitest run",
     "typecheck": "tsc --project tsconfig.json"
   },
   "dependencies": {
-    "@guardian/project-scanner": "^0.0.1"
+    "semver": "^7.8.5",
+    "ssri": "^11.0.0",
+    "tar": "^7.5.22",
+    "ts-morph": "^27.0.0",
+    "yaml": "^2.9.0"
+  },
+  "devDependencies": {
+    "@guardian/project-scanner": "^0.0.1",
+    "esbuild": "^0.28.2"
   }
 }

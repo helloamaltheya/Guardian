@@ -23,9 +23,28 @@ importers:
 
   apps/cli:
     dependencies:
+      semver:
+        specifier: ^7.8.5
+        version: 7.8.5
+      ssri:
+        specifier: ^11.0.0
+        version: 11.0.0
+      tar:
+        specifier: ^7.5.22
+        version: 7.5.22
+      ts-morph:
+        specifier: ^27.0.0
+        version: 27.0.2
+      yaml:
+        specifier: ^2.9.0
+        version: 2.9.1
+    devDependencies:
       '@guardian/project-scanner':
         specifier: ^0.0.1
         version: link:../../packages/project-scanner
+      esbuild:
+        specifier: ^0.28.2
+        version: 0.28.2
 
   packages/project-scanner:
     dependencies:
@@ -1329,5 +1348,4 @@ snapshots:
 
   yaml@2.9.0: {}
 
-  yaml@2.9.1:
-    optional: true
+  yaml@2.9.1: {}
