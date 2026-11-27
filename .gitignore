@@ -8,3 +8,4 @@ coverage/
 .DS_Store
 .claude/settings.local.json
 graphify-out/
+package-lock.json

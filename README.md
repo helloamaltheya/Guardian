@@ -185,6 +185,19 @@ npm run guardian -- scan ./test-projects/sample-typescript-app
 npm needs the `--` separator to pass CLI arguments through `npm run`; without it, npm treats the
 arguments as its own and they never reach Guardian. pnpm forwards them automatically.
 
+Running tests or typechecking at the root with npm needs the `--workspaces --if-present` form,
+since the root `test`/`typecheck` scripts shell out to `pnpm --recursive`:
+
+```bash
+# pnpm
+pnpm test
+pnpm typecheck
+
+# npm
+npm run test --workspaces --if-present
+npm run typecheck --workspaces --if-present
+```
+
 `inspect` performs one scan and prints the correlated declaration, resolution, imports, evidence,
 and API occurrences for the requested dependency.
 
