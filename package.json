@@ -4,6 +4,10 @@
   "private": true,
   "description": "Local dependency usage scanner for Node.js and TypeScript projects",
   "packageManager": "pnpm@10.28.1",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "engines": {
     "node": ">=20"
   },

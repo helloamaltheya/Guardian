@@ -151,12 +151,14 @@ on an already-cleaned artifact is a documented no-op), so this guarantee compose
 ## Requirements
 
 - Node.js 20 or newer
-- pnpm 10
+- pnpm 10, or npm (bundled with Node.js)
 
 ## Installation
 
 ```bash
 pnpm install
+# or
+npm install
 ```
 
 ## CLI
@@ -169,6 +171,19 @@ pnpm guardian inspect ./test-projects/sample-typescript-app axios
 pnpm guardian target ./test-projects/sample-typescript-app axios latest
 pnpm guardian impact ./test-projects/sample-typescript-app axios 1.6.0
 ```
+
+If using npm, run the same commands through `npm run guardian`:
+
+```bash
+# pnpm
+pnpm guardian scan ./test-projects/sample-typescript-app
+
+# npm
+npm run guardian -- scan ./test-projects/sample-typescript-app
+```
+
+npm needs the `--` separator to pass CLI arguments through `npm run`; without it, npm treats the
+arguments as its own and they never reach Guardian. pnpm forwards them automatically.
 
 `inspect` performs one scan and prints the correlated declaration, resolution, imports, evidence,
 and API occurrences for the requested dependency.
