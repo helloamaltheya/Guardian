@@ -438,13 +438,13 @@ const BLOCKING_REASON_COUNT: Record<VersionBumpBlockingReason, (summary: Migrati
 function printUsage(): void {
   console.error([
     "Usage:",
-    "  pnpm guardian scan <project-path>",
-    "  pnpm guardian inspect <project-path> <dependency>",
-    "  pnpm guardian target <project-path> <dependency> <target>",
-    "  pnpm guardian impact <project-path> <dependency> <target>",
-    "  pnpm guardian propose <project-path> <dependency> <target> [--json]",
-    "  pnpm guardian apply <project-path> <dependency> <target> [--yes]",
-    "  pnpm guardian ship <project-path> <dependency> <target> [--yes]",
+    "  guardian scan <project-path>",
+    "  guardian inspect <project-path> <dependency>",
+    "  guardian target <project-path> <dependency> <target>",
+    "  guardian impact <project-path> <dependency> <target>",
+    "  guardian propose <project-path> <dependency> <target> [--json]",
+    "  guardian apply <project-path> <dependency> <target> [--yes]",
+    "  guardian ship <project-path> <dependency> <target> [--yes]",
   ].join("\n"));
 }
 

@@ -1,6 +1,6 @@
 {
   "name": "@amaltheya/guardian",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local, deterministic dependency-upgrade impact analysis for Node.js/TypeScript projects — free CLI, no AI, nothing leaves your machine.",
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
