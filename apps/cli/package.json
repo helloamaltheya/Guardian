@@ -5,7 +5,7 @@
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Gotacme-31/Guardian.git",
+    "url": "https://github.com/helloamaltheya/Guardian.git",
     "directory": "apps/cli"
   },
   "bin": {

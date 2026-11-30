@@ -26,7 +26,7 @@ guardian impact ./my-project axios 1.6.0
 `scan` and `inspect` are fully offline. `target` and `impact` contact only the public npm
 registry. Installed-version resolution currently supports pnpm lockfile v9.
 
-See the [project repository](https://github.com/Gotacme-31/Guardian) for full documentation,
+See the [project repository](https://github.com/helloamaltheya/Guardian) for full documentation,
 the safety model, and current limitations.
 
 ## License
